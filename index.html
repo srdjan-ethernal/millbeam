@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Millbeam business software</title>
+<meta name="description" content="Millbeam is business software for manufacturers: one order from quote to payment, on one set of data. Watch every module in three minutes.">
+<meta property="og:title" content="Millbeam, every module in three minutes"><meta property="og:description" content="Business software for manufacturers: orders, purchasing, warehouse, production, delivery and finance on one set of data."><meta property="og:image" content="https://srdjan-ethernal.github.io/millbeam/poster.jpg"><meta property="og:url" content="https://srdjan-ethernal.github.io/millbeam/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%23ff6a4a' d='M2 19v-7l12-8v8l14-8v15zM0 22h30v5H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Onest:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1b1113);--ink:light-dark(#241216,#fbeeea);--soft:light-dark(#6a5357,#c9b0ae);--line:light-dark(#e6d8d5,#47302f);
+--hot:light-dark(#ff6a4a,#8c2a17);--onhot:light-dark(#241216,#fff3ef);
+--sky:light-dark(#c4e6fb,#1d4a63);--onsky:light-dark(#10283a,#e9f6ff);
+--btn:light-dark(#241216,#fff3ef);--onbtn:light-dark(#fff,#241216)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.num{font-family:Gabarito,Onest,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px);font-weight:800}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.hot{background:var(--hot);color:var(--onhot)}.sky{background:var(--sky);color:var(--onsky)}
+.lead{font-size:17px;margin-top:16px}
+button,.btn{font:600 16px/1.2 Onest,system-ui,sans-serif;min-height:46px;padding:12px 20px;border-radius:10px;border:2px solid var(--btn);background:var(--btn);color:var(--onbtn);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.ghost{background:transparent;color:inherit;border-color:currentColor}
+:focus-visible{outline:3px solid #2b8fd0;outline-offset:3px}
+
+header .in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
+header{padding:16px max(5vw,16px)}
+.logo{font-size:27px;font-weight:800;text-decoration:none;display:flex;align-items:center;gap:9px}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:auto}
+nav a{padding:11px 0;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.hero{padding:clamp(20px,3vw,44px) max(5vw,16px) 0}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,60px);align-items:end}
+.say{padding-bottom:clamp(28px,5vw,64px)}
+.what{font-weight:600;margin:28px 0 10px}
+.picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.picks button{background:transparent;color:inherit;border-color:currentColor;font-size:15px;padding:10px 12px;text-align:left;justify-content:flex-start}
+.picks [aria-pressed=true]{background:var(--btn);color:var(--onbtn);border-color:var(--btn)}
+#sum{margin-top:16px;min-height:3.1em}
+.roof{display:block;width:100%;height:auto;margin-bottom:-1px}
+.house{background:#3a1c20;padding:8px 8px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.room{background:#fff;color:#241216;display:flex;flex-direction:column;transition:background .3s}
+.room svg{display:block;width:100%;height:auto}
+.room div{padding:10px 12px 14px;min-height:112px}
+.room b{display:block;font-size:14px;font-weight:600}
+.room strong{display:block;font:700 20px/1.15 Gabarito,Onest,sans-serif;margin:2px 0 4px}
+.room small{font-size:13px;line-height:1.35;display:block}
+.room.on{background:#c4e6fb}
+.arm{transform-origin:100px 34px;animation:arm 3s ease-in-out infinite alternate}
+.stop .arm{animation-play-state:paused}
+@keyframes arm{from{transform:rotate(-9deg)}to{transform:rotate(11deg)}}
+.ground{height:18px;background:#3a1c20}
+
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#241216;border-radius:14px;margin:28px 0 18px}
+.chap{display:flex;flex-wrap:wrap;gap:8px}.chap button{font-size:14px;min-height:44px;padding:8px 13px;border-width:1px}
+
+.ask{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px);margin-top:36px}
+.ask article{border-top:2px solid var(--ink);padding:20px 0 34px}
+.ask h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:10px}
+.ask span{font-weight:600}.ask p+p{margin-top:6px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.prop{background:var(--bg);color:var(--ink);border-radius:16px;padding:clamp(20px,3vw,32px)}
+.prop dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:18px 0 22px}
+dt{color:var(--soft)}dd{margin:0;font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#res{margin-top:14px;min-height:3.1em}
+ul{padding-left:20px;margin:18px 0 0}li{margin:8px 0}
+
+label{font-weight:600}
+input[type=range]{width:100%;height:44px;accent-color:#e2472a;margin:4px 0 14px}
+.mods{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.mods legend{font-weight:600;padding:0;margin-bottom:4px}
+.mods label{font-weight:400;display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.mods input{width:20px;height:20px;accent-color:#e2472a;flex:none}
+.price{align-self:stretch;border-radius:16px;padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.num{font-size:clamp(52px,8vw,96px);font-weight:800;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.plan{margin-top:36px;display:grid;gap:14px}
+.step{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 28px;align-items:center;border-top:1px solid var(--line);padding-top:14px}
+.step p{color:var(--soft);font-size:15px}
+.track i{display:flex;align-items:center;height:48px;border-radius:8px;background:var(--sky);color:var(--onsky);font:600 14px Onest,sans-serif;padding:0 10px;white-space:nowrap}
+.step:last-child i{background:var(--hot);color:var(--onhot)}
+
+details{border-top:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font:700 20px/1.3 Gabarito,Onest,sans-serif;padding:14px 0}
+details p{padding-bottom:18px}
+
+footer{padding:28px max(5vw,16px);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+
+@media(max-width:960px){.hero .in{grid-template-columns:minmax(0,1fr)}.say{padding-bottom:0}nav{margin-left:0;width:100%}}
+@media(max-width:680px){.two,.ask,.step{grid-template-columns:minmax(0,1fr)}.house{grid-template-columns:repeat(2,minmax(0,1fr))}.room strong{font-size:18px}nav{gap:0 18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hot"><div class="in">
+<a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 19v-7l12-8v8l14-8v15z" fill="currentColor"/><path d="M0 22h30v5H0z" fill="currentColor"/></svg>Millbeam</a>
+<nav aria-label="Main menu"><a href="#watch">Watch</a><a href="#areas">Areas</a><a href="#suggestions">Suggestions</a><a href="#pricing">Pricing</a><a href="#switching">Switching</a><a href="#questions">Questions</a><a href="#status">Status</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hot hero"><div class="in">
+<div class="say">
+<h1>When one thing slips, the whole company knows at once</h1>
+<p class="lead">Millbeam is business software for manufacturers and distributors. Sales, purchasing, warehouse, production, delivery and finance all work from the same data.</p>
+<p class="what">An order for 1,200 chairs. What just happened?</p>
+<div class="picks" id="picks"></div>
+<p id="sum" aria-live="polite"></p>
+<p style="margin-top:12px"><a class="btn" href="#watch">Watch every module in 3 minutes</a></p>
+</div>
+<div>
+<svg class="roof" viewBox="0 0 720 120" aria-hidden="true">
+<path d="M596 6h44v114h-44z" fill="#3a1c20"/><path d="M596 22h44v12h-44z" fill="#fff"/>
+<path d="M0 120V84L150 30v54L300 30v54L450 30v54L560 44v40H720v36z" fill="#3a1c20"/>
+<path d="M112 58l26-9v35h-26zM262 58l26-9v35h-26zM412 58l26-9v35h-26z" fill="#c4e6fb"/>
+</svg>
+<div class="house" id="house"></div><div class="ground"></div>
+</div>
+</div></section>
+
+<section class="band" id="watch"><div class="in">
+<h2>Every module in three minutes</h2>
+<p class="lead">Recorded in the working program, with a made-up sample company. Pick a screen to jump to it.</p>
+<video id="film" controls preload="metadata" playsinline poster="poster.jpg"><source src="millbeam-tour.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="millbeam-tour.vtt"></video>
+<div class="chap" id="chap"><button class="ghost" data-t="7.33">Today</button><button class="ghost" data-t="13.23">Ask</button><button class="ghost" data-t="19.03">What if</button><button class="ghost" data-t="24.20">Orders</button><button class="ghost" data-t="29.87">One order</button><button class="ghost" data-t="33.97">Customers</button><button class="ghost" data-t="40.60">Deliveries</button><button class="ghost" data-t="44.80">Projects</button><button class="ghost" data-t="51.00">Service</button><button class="ghost" data-t="55.27">Purchasing</button><button class="ghost" data-t="60.00">Requests and offers</button><button class="ghost" data-t="65.67">Outside work</button><button class="ghost" data-t="69.60">Warehouse</button><button class="ghost" data-t="73.83">Scan</button><button class="ghost" data-t="78.37">Consignment</button><button class="ghost" data-t="82.83">Production</button><button class="ghost" data-t="87.60">Forecast and schedule</button><button class="ghost" data-t="92.13">Buffers and cards</button><button class="ghost" data-t="95.77">Products</button><button class="ghost" data-t="103.57">Product changes</button><button class="ghost" data-t="109.23">Machines</button><button class="ghost" data-t="113.70">Problems</button><button class="ghost" data-t="117.67">Finance</button><button class="ghost" data-t="123.03">Books</button><button class="ghost" data-t="129.07">Equipment</button><button class="ghost" data-t="133.77">People</button><button class="ghost" data-t="138.93">Pay</button><button class="ghost" data-t="146.33">Serbian forms</button><button class="ghost" data-t="155.90">Company details</button><button class="ghost" data-t="160.57">History</button><button class="ghost" data-t="164.60">Settings</button><button class="ghost" data-t="168.47">What’s covered</button></div>
+</div></section>
+
+<section class="band" id="areas" style="padding-top:0"><div class="in">
+<h2>Questions answered before your first coffee</h2>
+<p class="lead">All areas share one database. Use the ones you need and leave the rest for later.</p>
+<div class="ask" id="ask"></div>
+</div></section>
+
+<section class="band sky" id="suggestions"><div class="in two">
+<div><h2>Millbeam suggests, people decide</h2>
+<p class="lead">Millbeam spots the problem, works out a fix and shows the math. It orders nothing and pays nothing until someone at your company approves.</p>
+<ul><li>Every suggestion lists the data it came from.</li><li>You set who can approve, and up to what amount.</li><li>Every decision is recorded with a name and a time.</li></ul></div>
+<div class="prop"><h3>Order 300 seats from a second supplier</h3>
+<dl><dt>Why</dt><dd>The regular supplier is 4 working days late</dd><dt>Extra cost</dt><dd>300 × €1.20 = €360</dd><dt>Gain</dt><dd>1.5 fewer days of idle production</dd><dt>Approver</dt><dd>Head of purchasing</dd></dl>
+<div class="acts"><button id="yes">Approve</button><button id="no" class="ghost">Decline</button></div>
+<p id="res" aria-live="polite">Waiting for a decision.</p></div>
+</div></section>
+
+<section class="band" id="pricing"><div class="in two">
+<div><h2>What it could cost</h2>
+<p class="lead">Sample prices, not an offer. The base is €24 per user per month, and each area adds €6.</p><br>
+<label for="users">Number of users: <output id="uo" for="users">40</output></label>
+<input type="range" id="users" min="5" max="300" step="5" value="40">
+<fieldset class="mods" id="mods"><legend>Areas</legend></fieldset></div>
+<div class="price hot" aria-live="polite"><p>Per month</p><div class="num" id="total"></div><p id="per" class="lead"></p></div>
+</div></section>
+
+<section class="band" id="switching" style="padding-top:0"><div class="in">
+<h2>A twelve-week switch, as a sample plan</h2>
+<p class="lead">No company has switched yet. This is how we would do it: the old system keeps running until the numbers in both match.</p>
+<div class="plan" id="plan"></div>
+</div></section>
+
+<section class="band" id="questions" style="padding-top:0"><div class="in">
+<h2 style="margin-bottom:28px">What people ask first</h2>
+<details open><summary>Do we have to take everything at once?</summary><p>No. You can use only some of the screens. Everything stays in the same place when you start using the others.</p></details>
+<details><summary>What if we want to leave?</summary><p>You can download orders, stock and the ledger as CSV files at any time.</p></details>
+<details><summary>Who can see salaries and prices?</summary><p>Only people with access to staff or finance see what each person earns. Everyone who signs in can see the other screens, but can change only what their role allows.</p></details>
+<details><summary>Does it work in a warehouse with no signal?</summary><p>No. Millbeam runs in a browser on one computer for now, so phones and scanners elsewhere cannot reach it yet.</p></details>
+</div></section>
+
+<section class="band hot" id="status"><div class="in two">
+<div><h2>Where Millbeam stands today</h2><p class="lead">It is a working prototype, not a product on sale. Of 63 functions we found across 14 business systems, 48 work and 15 work partly.</p></div>
+<ul style="margin:0"><li>It has been tried only with sample data.</li><li>Pay and tax forms cover Serbia only, and none has been filed yet.</li><li>It is not ready for real company books.</li></ul>
+</div></section>
+
+</main>
+<footer><div class="in"><a class="logo" href="#top">Millbeam</a><p>Millbeam is a prototype. The company, prices, dates and examples on this page are made up.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>'€'+n.toLocaleString('en-US');
+const man=(x,c)=>`<circle cx="${x}" cy="46" r="9" fill="#8a4b36"/><path d="M${x-9} 44a9 9 0 0 1 18 0z" fill="#3a1c20"/><path d="M${x-14} 86V70a14 14 0 0 1 28 0v16z" fill="${c}"/>`;
+const box=(x,y,s=16)=>`<path d="M${x} ${y}h${s}v${s}h-${s}z" fill="#e9a26b"/><path d="M${x+s*.65} ${y}h${s*.35}v${s}h-${s*.35}z" fill="#c97f4a"/><path d="M${x+s*.38} ${y}h${s*.2}v${s*.45}h-${s*.2}z" fill="#fff"/>`;
+const chair=x=>`<path d="M${x} 62h4v28h-4zM${x} 74h18v4h-18zM${x+14} 76h4v14h-4z" fill="#ff6a4a"/>`;
+const wheel=x=>`<circle cx="${x}" cy="94" r="10" fill="#241216"/><circle cx="${x}" cy="94" r="4" fill="#fff"/>`;
+const scene=(wall,s)=>`<svg viewBox="0 0 200 110" aria-hidden="true"><path d="M0 0h200v110H0z" fill="${wall}"/><path d="M0 102h200v8H0z" fill="#7a3a33"/>${s}</svg>`;
+const art={
+sales:scene('#ffd9cf',`<path d="M118 14h62v42h-62z" fill="#fff"/><path d="M122 18h54v34h-54z" fill="#8fcbee"/><path d="M122 52l18-18 14 12 9-7 13 13z" fill="#4f9fc9"/>${man(62,'#ff6a4a')}<path d="M24 80h118v8H24zM32 88h7v14h-7zM127 88h7v14h-7z" fill="#5c2a28"/><path d="M88 58h36v22H88z" fill="#3a1c20"/><path d="M91 61h30v16H91z" fill="#c4e6fb"/>`),
+purchasing:scene('#bfe0f3',`<circle cx="164" cy="24" r="11" fill="#fff"/><path d="M14 34h104v60H14z" fill="#fff"/><path d="M14 80h104v14H14z" fill="#d9c5c1"/><path d="M118 50h34l22 24v20h-56z" fill="#ff6a4a"/><path d="M126 56h23l15 18h-38z" fill="#c4e6fb"/>${box(34,48,24)}${box(66,48,24)}${wheel(42)}${wheel(144)}`),
+warehouse:scene('#f6e3dc',`<path d="M20 10h6v92h-6zM174 10h6v92h-6zM97 10h6v92h-6zM20 38h160v5H20zM20 68h160v5H20z" fill="#2f6f93"/>${box(34,18,20)}${box(58,18,20)}${box(114,22)}${box(140,18,20)}${box(32,52)}${box(70,48,20)}${box(112,48,20)}${box(150,52)}${box(36,78,24)}${box(66,82,20)}${box(122,78,24)}`),
+production:scene('#ffe9e2',`<path d="M70 0h60v14H70z" fill="#3a1c20"/><path d="M95 14h10v20H95z" fill="#2f6f93"/><g class="arm"><path d="M95 30h10v32H95z" fill="#4f9fc9"/><path d="M88 60h24v6H88zM88 66h5v9h-5zM107 66h5v9h-5z" fill="#3a1c20"/></g><circle cx="100" cy="34" r="8" fill="#3a1c20"/>${chair(28)}${chair(92)}${chair(156)}<path d="M8 90h184v10H8z" fill="#5c2a28"/><path d="M14 93h172v3H14z" fill="#b98a82"/>`),
+delivery:scene('#a9d6ef',`<path d="M0 74l40-26 34 20 44-34 82 44v24H0z" fill="#7fbbdc"/><path d="M36 42h92l34 28h14v24H36z" fill="#fff"/><path d="M120 48h7l26 22h-33z" fill="#3a1c20"/><path d="M36 72h140v8H36z" fill="#ff6a4a"/>${wheel(66)}${wheel(146)}`),
+finance:scene('#fff0ea',`<path d="M106 12h76v52h-76z" fill="#3a1c20"/><path d="M116 44h11v12h-11zM133 36h11v20h-11zM150 28h11v28h-11z" fill="#c4e6fb"/><path d="M167 20h9v36h-9z" fill="#ff6a4a"/>${man(56,'#2f6f93')}<path d="M18 80h140v8H18zM26 88h7v14h-7zM143 88h7v14h-7z" fill="#5c2a28"/><path d="M84 74h30v6H84zM88 68h26v6H88z" fill="#fff"/><path d="M84 79h30v1H84zM88 73h26v1H88z" fill="#c9a8a2"/>`)};
+const names={sales:'Sales',purchasing:'Purchasing',warehouse:'Warehouse',production:'Production',delivery:'Delivery',finance:'Finance'};
+const base={sales:['1,200 chairs','Worth €57,600'],purchasing:['Arrives 12 January','800 seats from the supplier'],warehouse:['400 seats','Enough for the first two days'],production:['11–18 January','200 chairs a day'],delivery:['19 January','Date confirmed to the customer'],finance:['Paid by 18 February','30 days after delivery']};
+const cases=[
+['All on schedule','Six departments see the same order and the same date.',{}],
+['Supplier is late','A delay of 4 working days moves delivery to 25 January. Sales sees it right away and can tell the customer.',{sales:['Tell the customer','A draft message is ready'],purchasing:['Arrives 18 January','4 working days late'],production:['Done 22 January','Idle from 13 to 18 January'],delivery:['25 January','Instead of 19 January'],finance:['Paid by 24 February','Cash forecast updated']}],
+['Order doubles','Twice the quantity needs another 1,200 seats and six more days of work. You have the new date while the customer is still on the phone.',{sales:['2,400 chairs','Worth €115,200'],purchasing:['1,200 more seats','Needed by 18 January'],production:['11–26 January','Six more days of work'],delivery:['27 January','Full quantity in one go'],finance:['Paid by 26 February','Twice the income']}],
+['Machine is down','A breakdown on 14 and 15 January moves delivery by two working days. Purchasing has nothing to change.',{sales:['Tell the customer','Two working days later'],production:['Done 20 January','Down on 14 and 15 January'],delivery:['21 January','Instead of 19 January'],finance:['Paid by 20 February','Cash forecast updated']}]];
+$('picks').innerHTML=cases.map((c,i)=>`<button data-i="${i}">${c[0]}</button>`).join('');
+$('house').innerHTML=Object.keys(names).map(k=>`<section class="room" id="r-${k}">${art[k]}<div><b>${names[k]}</b><strong></strong><small></small></div></section>`).join('');
+const show=i=>{const c=cases[i];$('sum').textContent=c[1];
+document.querySelectorAll('#picks button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+for(const k in names){const r=$('r-'+k),v=c[2][k]||base[k];r.classList.toggle('on',!!c[2][k]);r.querySelector('strong').textContent=v[0];r.querySelector('small').textContent=v[1]}
+$('r-production').classList.toggle('stop',i===3)};
+$('picks').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};show(1);
+
+$('ask').innerHTML=[
+['How much cash will we have in three weeks?','Finance','Money in and out by day, from real invoices and orders.'],
+['What do we need to order today?','Purchasing','A list by supplier, based on stock and the production plan.'],
+['Where is the pallet that came in yesterday?','Warehouse','The shelf, the quantity and the name of whoever received it.'],
+['Can we promise Friday?','Sales','A date worked out from free machines and available material.'],
+['Why is the line behind?','Production','Stoppages by cause, length and the job that is waiting.'],
+['Which customer is waiting, and why?','Delivery','Every open shipment, with the reason for each delay.']
+].map(a=>`<article><h3>${a[0]}</h3><p><span>${a[1]}.</span> ${a[2]}</p></article>`).join('');
+
+$('chap').onclick=e=>{const b=e.target.closest('button');if(b){$('film').currentTime=+b.dataset.t+.05;$('film').play()}};
+$('yes').onclick=()=>$('res').textContent='Approved. In real use, the order would now go to the supplier.';
+$('no').onclick=()=>$('res').textContent='Declined. Nothing was ordered, and delivery stays on 25 January.';
+
+$('mods').insertAdjacentHTML('beforeend',Object.entries(names).map(([k,n],i)=>`<label for="m-${k}"><input type="checkbox" id="m-${k}"${i<3?' checked':''}>${n}</label>`).join(''));
+const calc=()=>{const u=+$('users').value,m=document.querySelectorAll('#mods input:checked').length,p=24+6*m;
+$('uo').textContent=u;$('total').textContent=fmt(m?u*p:0);$('per').textContent=m?`€${p} per user, excluding VAT`:'Choose at least one area.'};
+$('users').oninput=calc;$('mods').onchange=calc;calc();
+
+$('plan').innerHTML=[['Taking stock','The items, customers and rules you actually use',1,2],['Moving the data','Duplicate and outdated records get cleaned up on the way',3,5],['Training on the job','Everyone learns only their own part',5,8],['Both systems side by side','The numbers are compared every day',8,11],['Turning off the old one','Old data stays available to read',12,12]]
+.map(([n,d,a,b])=>`<div class="step"><div><h3>${n}</h3><p>${d}</p></div><div class="track"><i style="width:max(${(b-a+1)/12*100}%,104px);margin-left:min(${(a-1)/12*100}%,100% - 104px)">${a===b?'Week '+a:'Weeks '+a+'–'+b}</i></div></div>`).join('');
+
+}
+</script>
+</body>
+</html>
