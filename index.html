@@ -112,7 +112,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
 <body>
 <header class="hot"><div class="in">
 <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 19v-7l12-8v8l14-8v15z" fill="currentColor"/><path d="M0 22h30v5H0z" fill="currentColor"/></svg>Millbeam</a>
-<nav aria-label="Main menu"><a href="#watch">Watch</a><a href="#areas">Areas</a><a href="#ai">AI</a><a href="#suggestions">Suggestions</a><a href="#pricing">Pricing</a><a href="#switching">Switching</a><a href="#questions">Questions</a><a href="#status">Status</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main menu"><a href="#watch">Watch</a><a href="#areas">Areas</a><a href="#ai">AI</a><a href="#sap">With SAP</a><a href="#suggestions">Suggestions</a><a href="#pricing">Pricing</a><a href="#switching">Switching</a><a href="#questions">Questions</a><a href="#status">Status</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -137,7 +137,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
 
 <section class="band" id="watch"><div class="in">
 <h2>Every module in three minutes</h2>
-<p class="lead">Recorded in the working program, with a made-up sample company. Bank, Costs, Pay suppliers and Late customers came later and are not in it. Pick a screen to jump to it.</p>
+<p class="lead">Recorded in the working program, with a made-up sample company. Bank, Costs, Pay suppliers, Late customers and Check SAP orders came later and are not in it. Pick a screen to jump to it.</p>
 <video id="film" controls preload="metadata" playsinline poster="poster.jpg"><source src="millbeam-tour.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="millbeam-tour.vtt"></video>
 <div class="chap" id="chap"><button class="ghost" data-t="7.23">Today</button><button class="ghost" data-t="13.17">Ask</button><button class="ghost" data-t="18.63">What if</button><button class="ghost" data-t="23.90">Orders</button><button class="ghost" data-t="29.43">One order</button><button class="ghost" data-t="33.30">Customers</button><button class="ghost" data-t="39.37">Deliveries</button><button class="ghost" data-t="43.87">Projects</button><button class="ghost" data-t="49.87">Service</button><button class="ghost" data-t="54.30">Purchasing</button><button class="ghost" data-t="59.10">Requests and offers</button><button class="ghost" data-t="64.30">Outside work</button><button class="ghost" data-t="68.33">Warehouse</button><button class="ghost" data-t="72.50">Scan</button><button class="ghost" data-t="77.00">Consignment</button><button class="ghost" data-t="82.00">Production</button><button class="ghost" data-t="86.67">Forecast and schedule</button><button class="ghost" data-t="91.27">Buffers and cards</button><button class="ghost" data-t="95.13">Products</button><button class="ghost" data-t="102.40">Product changes</button><button class="ghost" data-t="108.57">Machines</button><button class="ghost" data-t="113.10">Problems</button><button class="ghost" data-t="117.27">Finance</button><button class="ghost" data-t="122.80">Books</button><button class="ghost" data-t="128.60">Equipment</button><button class="ghost" data-t="133.53">People</button><button class="ghost" data-t="138.37">Pay</button><button class="ghost" data-t="146.07">Serbian forms</button><button class="ghost" data-t="156.80">Company details</button><button class="ghost" data-t="161.20">History</button><button class="ghost" data-t="165.27">Settings</button><button class="ghost" data-t="169.30">What’s covered</button></div>
 </div></section>
@@ -155,6 +155,23 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
 <article><h3>In the prototype today</h3><ul><li>Ask about orders, stock, delivery dates or cash in plain words. The AI assistant looks up the answer in your data.</li><li>The assistant can only read. It can't change anything, and it never sees what people earn.</li><li>It is off until you turn it on. So far it has been tested only against a stand-in, not the live AI service.</li><li>Dates, forecasts and suggestions come from fixed rules you can check, not from AI.</li></ul></article>
 <article><h3>What we are building next</h3><ul><li>AI that watches orders, stock and machines, and says what will be late and why.</li><li>A fix ready for approval: a purchase order, a new schedule or a message to the customer.</li><li>A record of what AI proposed and who approved it.</li><li>Fixed rules that check every number before anything is saved.</li></ul></article>
 </div></div></section>
+
+<section class="band" id="sap" style="padding-top:0"><div class="in">
+<h2>Staying on SAP? See which orders will be late</h2>
+<p class="lead">Export a few tables from SAP and load them into Millbeam. It lists the orders that will be late, by how much and why. Nothing changes in your SAP.</p>
+<div class="list"><table>
+<thead><tr><th scope="col">Made-up example</th><th scope="col">Result</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">80 cast housings for Dairy Lines</th><td>2 working days late</td><td>The foundry delivers on 21 January, and the customer wants them on 19 January</td></tr>
+<tr><th scope="row">60 pumps for Dairy Lines</th><td>At risk</td><td>Steel bars were due on 26 December and have not arrived</td></tr>
+<tr><th scope="row">10 large pumps for Harbour Cooling</th><td>Cannot tell</td><td>A motor must be ordered, but the files do not say how long delivery takes</td></tr>
+<tr><th scope="row">30 pumps for North Water Works</th><td>On time</td><td>Everything is in stock</td></tr>
+</tbody></table></div>
+<ul class="more"><li>It needs materials, stock and sales orders, as Excel or text files. Parts lists, purchase orders and production orders make the result more exact.</li>
+<li>Load new files the next day and see what changed.</li>
+<li>There is no direct link to SAP, and it does not count how busy the machines are.</li>
+<li>We have not tried it with real SAP files yet.</li></ul>
+<p class="note">SAP is a trademark of SAP SE. Millbeam is not affiliated with SAP.</p>
+</div></section>
 
 <section class="band sky" id="suggestions"><div class="in two">
 <div><h2>Millbeam suggests, people decide</h2>
@@ -209,7 +226,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
 </div></section>
 
 <section class="band hot" id="status"><div class="in two">
-<div><h2>Where Millbeam stands today</h2><p class="lead">It is a working prototype, not a product on sale. It covers 77 functions. 65 work and 12 work partly.</p></div>
+<div><h2>Where Millbeam stands today</h2><p class="lead">It is a working prototype, not a product on sale. It covers 78 functions. 65 work and 13 work partly.</p></div>
 <ul style="margin:0"><li>It has been tried only with sample data.</li><li>Pay and tax forms cover Serbia only, and none has been filed yet.</li><li>It is not ready for real company books.</li></ul>
 </div></section>
 
