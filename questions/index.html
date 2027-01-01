@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Questions about Millbeam</title>
+<meta name="description" content="What people ask first, how a switch would go, and what works today.">
+<meta property="og:title" content="Questions about Millbeam"><meta property="og:description" content="What people ask first, how a switch would go, and what works today."><meta property="og:image" content="https://srdjan-ethernal.github.io/millbeam/poster.jpg"><meta property="og:url" content="https://srdjan-ethernal.github.io/millbeam/questions/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%23ff6a4a' d='M2 19v-7l12-8v8l14-8v15zM0 22h30v5H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="hot"><div class="in">
+<a class="logo" href="../"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 19v-7l12-8v8l14-8v15z" fill="currentColor"/><path d="M0 22h30v5H0z" fill="currentColor"/></svg>Millbeam</a>
+<nav aria-label="Main menu"><a href="../features/">What it does</a><a href="../ai/">AI</a><a href="../sap/">With SAP</a><a href="../pricing/">Pricing</a><a href="../trial/">Trial</a><a href="../questions/" aria-current="page">Questions</a></nav>
+</div></header>
+<main>
+<section class="hot top slim"><div class="in"><h1>What people ask first</h1>
+<p class="lead">And what works today, said plainly.</p></div></section>
+
+<section class="band" id="questions"><div class="in">
+<details open><summary>Do we have to take everything at once?</summary><p>No. You can use only some of the screens. Everything stays in the same place when you start using the others.</p></details>
+<details><summary>What if we want to leave?</summary><p>You can download everything at any time: one zip with every table as a CSV file, and the files you attached. Passwords and keys are left out.</p></details>
+<details><summary>Who can see salaries and prices?</summary><p>Only people with access to staff or finance see what each person earns. Other screens open only for the areas a person works in, such as sales or finance.</p></details>
+<details><summary>Does it work in a warehouse with no signal?</summary><p>No, it needs a connection to the computer that runs it. Other devices can connect over HTTPS once that is set up. We have not tried it with a phone yet.</p></details>
+</div></section>
+
+<section class="band hot" id="status"><div class="in two">
+<div><h2>Where Millbeam stands today</h2><p class="lead">It is a working prototype. You can buy a trial, but no factory has gone through one yet. It covers 132 functions. 100 work and 32 work partly.</p></div>
+<ul style="margin:0"><li>It has been tried only with sample data.</li><li>Pay and tax forms cover Serbia only, and none has been filed yet.</li><li>It is not ready for real company books.</li></ul>
+</div></section>
+
+<section class="band" id="switching"><div class="in">
+<h2>A twelve-week switch, as a sample plan</h2>
+<p class="lead">No company has switched yet. This is how we would do it: the old system keeps running until the numbers in both match.</p>
+<div class="plan" id="plan"></div>
+</div></section>
+
+
+</main>
+<footer><div class="in"><a class="logo" href="../">Millbeam</a><p>Millbeam is a prototype. The company, dates and examples shown here are made up.</p><span class="links"><a href="../partners/">Partners</a><a href="https://www.linkedin.com/company/millbeam/">LinkedIn</a></span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>'€'+n.toLocaleString('en-US');
+$('plan').innerHTML=[['Taking stock','The items, customers and rules you actually use',1,2],['Moving the data','Duplicate and outdated records get cleaned up on the way',3,5],['Training on the job','Everyone learns only their own part',5,8],['Both systems side by side','The numbers are compared every day',8,11],['Turning off the old one','Old data stays available to read',12,12]]
+.map(([n,d,a,b])=>`<div class="step"><div><h3>${n}</h3><p>${d}</p></div><div class="track"><i style="width:max(${(b-a+1)/12*100}%,104px);margin-left:min(${(a-1)/12*100}%,100% - 104px)">${a===b?'Week '+a:'Weeks '+a+'–'+b}</i></div></div>`).join('');
+}
+</script>
+</body>
+</html>

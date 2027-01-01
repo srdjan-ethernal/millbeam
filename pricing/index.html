@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Millbeam could cost</title>
+<meta name="description" content="Sample prices for the people in the office. People on the shop floor would be free.">
+<meta property="og:title" content="What Millbeam could cost"><meta property="og:description" content="Sample prices for the people in the office. People on the shop floor would be free."><meta property="og:image" content="https://srdjan-ethernal.github.io/millbeam/poster.jpg"><meta property="og:url" content="https://srdjan-ethernal.github.io/millbeam/pricing/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%23ff6a4a' d='M2 19v-7l12-8v8l14-8v15zM0 22h30v5H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="hot"><div class="in">
+<a class="logo" href="../"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 19v-7l12-8v8l14-8v15z" fill="currentColor"/><path d="M0 22h30v5H0z" fill="currentColor"/></svg>Millbeam</a>
+<nav aria-label="Main menu"><a href="../features/">What it does</a><a href="../ai/">AI</a><a href="../sap/">With SAP</a><a href="../pricing/" aria-current="page">Pricing</a><a href="../trial/">Trial</a><a href="../questions/">Questions</a></nav>
+</div></header>
+<main>
+<section class="hot top slim"><div class="in"><h1>What it could cost</h1>
+<p class="lead">The trial costs €3,000. The yearly prices below are samples, not an offer.</p><p class="acts" style="margin-top:24px"><a class="btn" href="../trial/">See how the trial works</a></p></div></section>
+
+<section class="band" id="pricing"><div class="in"><div class="two">
+<div><h2>Pay for the office, not the shop floor</h2>
+<p class="lead">People on the shop floor would be free: they scan, report pieces, receive goods, count stock and record their hours.</p><br>
+<label for="users">People in the office: <output id="uo" for="users">12</output></label>
+<input type="range" id="users" min="1" max="50" value="12">
+<fieldset class="mods" id="plans"><legend>Plan</legend>
+<label for="p-start"><input type="radio" name="p" id="p-start">Start, up to 10 people</label>
+<label for="p-company"><input type="radio" name="p" id="p-company" checked>Company, every area</label></fieldset></div>
+<div class="price hot" aria-live="polite"><p>Per month</p><div class="num" id="total"></div><p id="per" class="lead"></p></div>
+</div>
+<div class="list"><table>
+<thead><tr><th scope="col">Without VAT</th><th scope="col">Start</th><th scope="col">Company</th></tr></thead><tbody>
+<tr><th scope="row">Areas</th><td>Sales, purchasing, warehouse, production and delivery</td><td>All of Start, plus finance, people and pay, projects, service and equipment</td></tr>
+<tr><th scope="row">Per month</th><td>€290 with 5 office users</td><td>€590 with 10 office users</td></tr>
+<tr><th scope="row">Each extra office user, per month</th><td>€35, up to 10 users</td><td>€35 up to 25 users, then €20</td></tr>
+<tr><th scope="row">A year in advance</th><td>€3,190</td><td>€6,490</td></tr>
+<tr><th scope="row">Permanent licence, first year of updates included</th><td>€8,700</td><td>€17,700</td></tr>
+<tr><th scope="row">Updates and support after that, optional</th><td>€1,740 a year</td><td>€3,540 a year</td></tr>
+<tr><th scope="row">Setup and training</th><td>€3,200, up to 8 days</td><td>€8,000, up to 20 days</td></tr>
+</tbody></table></div>
+<ul class="more"><li>More than 50 office users, or several companies: by quote.</li>
+<li>An extra office user on a permanent licence: €1,050, or €600 from the 26th.</li>
+<li>Factory check before you decide: €800 for two days and a written plan, taken off the setup price if you continue.</li>
+<li>Extra day of work: €400. Travel is charged at cost.</li>
+<li>Email support is included. Phone support with a reply within four working hours: €150 a month.</li>
+<li>The first five companies would pay half the subscription for 12 months and half the setup price.</li></ul>
+</div></section>
+
+
+</main>
+<footer><div class="in"><a class="logo" href="../">Millbeam</a><p>Millbeam is a prototype. The company, dates and examples shown here are made up.</p><span class="links"><a href="../partners/">Partners</a><a href="https://www.linkedin.com/company/millbeam/">LinkedIn</a></span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>'€'+n.toLocaleString('en-US');
+const calc=()=>{const u=+$('users').value,s=$('p-start');s.disabled=u>10;if(s.disabled)$('p-company').checked=true;
+const base=s.checked?290:590,inc=s.checked?5:10,x=Math.max(0,u-inc),low=Math.max(0,u-25);
+$('uo').textContent=u;$('total').textContent=fmt(base+35*(x-low)+20*low);$('per').textContent=`${s.checked?'Start':'Company'}, ${x?`${inc} office users and ${x} extra`:`up to ${inc} office users`}, excluding VAT`};
+$('users').oninput=calc;$('plans').onchange=calc;calc();
+}
+</script>
+</body>
+</html>

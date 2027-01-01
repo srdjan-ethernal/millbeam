@@ -103,3 +103,18 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
 ol.days{list-style:none;padding:0;margin:36px 0 0}ol.days li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px 28px;border-top:2px solid var(--ink);padding:20px 0 26px;margin:0}ol.days p{margin-top:6px}
 table.small{min-width:0}table.small td:last-child{text-align:right;font:700 24px/1.2 Gabarito,Onest,sans-serif}
 @media(max-width:680px){ol.days li{grid-template-columns:minmax(0,1fr)}}
+/* Short front page and its separate pages */
+.slim{padding-bottom:clamp(28px,4vw,48px)}.slim h1{max-width:22ch}
+.hero .lead{font-size:19px}.hero .acts{margin-top:28px}
+.house.one{display:block;padding:8px}.house.one video{margin:0;border-radius:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.mini{background:var(--sky);color:var(--onsky);border-radius:14px;padding:20px 22px;min-height:232px;margin-bottom:24px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.mini dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto}.mini dt,.mini dd{padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);color:inherit}
+.mini dd{font:700 20px/1.2 Gabarito,Onest,sans-serif;text-align:right}.mini small{display:block;font:500 13px/1.4 Onest,sans-serif}
+.mini dl>:nth-child(-n+2){border-top:0}.mini .late{color:light-dark(#a82a10,#ffb3a0)}.mini .good{color:light-dark(#0b5c34,#a4e6c0)}
+.three .mini p{margin:0;font-size:16px}.three .mini p.late{font:700 22px/1.2 Gabarito,Onest,sans-serif}
+.three h2{font-size:28px}.three p{font-size:17px;margin-top:12px}
+.rows{margin-top:28px}.rows>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:4px 28px;border-top:1px solid var(--line);padding:18px 0}
+.band+.band:not(.hot):not(.sky){padding-top:0}.hot+.band:not(.hot):not(.sky),.sky+.band:not(.hot):not(.sky){padding-top:clamp(48px,7vw,92px)}
+nav [aria-current]{text-decoration:underline;text-underline-offset:5px}.links{display:flex;gap:20px}
+@media(max-width:680px){.three,.rows>div{grid-template-columns:minmax(0,1fr)}}

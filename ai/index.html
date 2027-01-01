@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What AI does in Millbeam</title>
+<meta name="description" content="AI reads orders, offers and bills, looks into problems and prepares the fix. A person approves everything.">
+<meta property="og:title" content="What AI does in Millbeam"><meta property="og:description" content="AI reads orders, offers and bills, looks into problems and prepares the fix. A person approves everything."><meta property="og:image" content="https://srdjan-ethernal.github.io/millbeam/poster.jpg"><meta property="og:url" content="https://srdjan-ethernal.github.io/millbeam/ai/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%23ff6a4a' d='M2 19v-7l12-8v8l14-8v15zM0 22h30v5H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="hot"><div class="in">
+<a class="logo" href="../"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 19v-7l12-8v8l14-8v15z" fill="currentColor"/><path d="M0 22h30v5H0z" fill="currentColor"/></svg>Millbeam</a>
+<nav aria-label="Main menu"><a href="../features/">What it does</a><a href="../ai/" aria-current="page">AI</a><a href="../sap/">With SAP</a><a href="../pricing/">Pricing</a><a href="../trial/">Trial</a><a href="../questions/">Questions</a></nav>
+</div></header>
+<main>
+<section class="hot top slim"><div class="in"><h1>AI does the legwork, people decide</h1>
+<p class="lead">AI looks into the problem and prepares the fix. A person approves it. This is in the prototype now, but not yet tried with the live AI service.</p></div></section>
+
+<section class="band"><div class="in">
+<h2>From your customers</h2>
+<div class="rows"><div><h3>Orders</h3><p>Paste an e-mail or choose a PDF, and the quote is filled in. You see your price next to theirs, and what is unclear.</p></div><div><h3>Delivery plans</h3><p>See what changed, what you can send in time, and which other orders would go later. It cancels nothing.</p></div><div><h3>Questions</h3><p>It writes the reply. The program puts in the dates from your plan and checks every number.</p></div><div><h3>Quotes without an answer</h3><p>See which ones to ask about, and why you lost others. It writes a reminder without prices or dates.</p></div><div><h3>Complaints</h3><p>It suggests possible causes, only from what your records say, and drafts the reply.</p></div></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>From your suppliers</h2>
+<div class="rows"><div><h3>Offers</h3><p>It fills in prices and delivery times. You see when the goods would come and which orders would be late.</p></div><div><h3>Price lists</h3><p>See what each product will cost you and the margin that is left, before you save anything.</p></div><div><h3>Delivery notes</h3><p>It finds the purchases. You count the goods, and only what you counted is received.</p></div><div><h3>Inspection certificates</h3><p>It copies the measured values, and the program compares them with your limits.</p></div><div><h3>Bills</h3><p>The program compares amounts with what you ordered and received, and warns you when the bank account is not the one in your records.</p></div></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>In the factory</h2>
+<div class="rows"><div><h3>What needs attention</h3><p>Fixed rules check orders, stock and machines every 15 minutes. The AI looks into that list and writes a short brief for the day.</p></div><div><h3>What just happened</h3><p>Write it in your own words: a stopped machine, goods that arrived. It prepares the changes, and you confirm each one.</p></div><div><h3>New products</h3><p>It fills in parts and steps from a description or a PDF. What the text does not say stays empty or is marked.</p></div><div><h3>Work instructions</h3><p>It drafts the text for each step, and lists what somebody still has to add.</p></div><div><h3>Machine trouble</h3><p>Say what the machine does. You see what helped before, which orders would be late, and what to check first.</p></div><div><h3>Shift handover</h3><p>One page with what was made, what stands still and what comes next.</p></div></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>When you ask</h2>
+<div class="rows"><div><h3>Anything in your data</h3><p>Ask about orders, stock, dates or cash in plain words.</p></div><div><h3>Before a talk</h3><p>One page shows what your records say about a customer or supplier. The AI suggests what to bring up.</p></div><div><h3>The week</h3><p>The last seven days next to the seven before, with a short comment if you want one.</p></div><div><h3>Your own AI programs</h3><p>With a key, programs that use MCP can read orders, stock and dates. They can’t change anything.</p></div></div>
+</div></section>
+
+<section class="band sky" id="suggestions"><div class="in two">
+<div><h2>Millbeam suggests, people decide</h2>
+<p class="lead">Millbeam spots the problem, works out a fix and shows the math. It orders nothing and pays nothing until someone at your company approves.</p>
+<ul><li>Every suggestion lists the data it came from.</li><li>You set who can approve, and up to what amount.</li><li>Every decision is recorded with a name and a time.</li></ul></div>
+<div class="prop"><h3>Order 300 seats from a second supplier</h3>
+<dl><dt>Why</dt><dd>The regular supplier is 4 working days late</dd><dt>Extra cost</dt><dd>300 × €1.20 = €360</dd><dt>Gain</dt><dd>1.5 fewer days of idle production</dd><dt>Approver</dt><dd>Head of purchasing</dd></dl>
+<div class="acts"><button id="yes">Approve</button><button id="no" class="ghost">Decline</button></div>
+<p id="res" aria-live="polite">Waiting for a decision.</p></div>
+</div></section>
+
+<section class="band" id="rules"><div class="in">
+<h2>You stay in charge</h2>
+<ul class="more"><li>It approves nothing, sends no messages, and never sees what people earn.</li><li>Dates, costs and forecasts come from fixed rules you can check, not from AI.</li><li>If you decline a proposal and say why, it can’t propose the same thing again for seven days.</li><li>The AI is off until you turn it on. Then what you write or paste and the data it looks up are sent to Anthropic, and its use is billed to your own Anthropic account.</li><li>You can check it yourself on 13 examples from a made-up company.</li><li>So far we have tested it only against a stand-in, not the live AI service or another AI program.</li></ul>
+</div></section>
+</main>
+<footer><div class="in"><a class="logo" href="../">Millbeam</a><p>Millbeam is a prototype. The company, dates and examples shown here are made up.</p><span class="links"><a href="../partners/">Partners</a><a href="https://www.linkedin.com/company/millbeam/">LinkedIn</a></span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>'€'+n.toLocaleString('en-US');
+$('yes').onclick=()=>$('res').textContent='Approved. In real use, the order would now go to the supplier.';
+$('no').onclick=()=>$('res').textContent='Declined. Nothing was ordered, and delivery stays on 25 January.';
+}
+</script>
+</body>
+</html>
